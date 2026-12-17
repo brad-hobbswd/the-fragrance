@@ -381,61 +381,12 @@ Next Chapter →
 
 </section>
 
-<footer class="footer">
-
-<h2>
-
-The Fragrance
-
-</h2>
-
-<p>
-
-Some offerings cannot be measured by money.
-
-Some worship costs everything.
-
-</p>
-
-<div class="footer-links">
-
-<a href="index.html">
-
-Home
-
-</a>
-
-<a href="contents.html">
-
-Contents
-
-</a>
-
-<a href="chapter2.html">
-
-Next Chapter
-
-</a>
-
-</div>
-
-<div class="divider"></div>
-
-<div class="copyright">
-
-© Bradley Hobbs
-
-<br><br>
-
-The fragrance filled the room.
-
-<br><br>
-
-Then the fragrance filled the world.
-
-</div>
-
-</footer>
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 
 </body>
 </html>
