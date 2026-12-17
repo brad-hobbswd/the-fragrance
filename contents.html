@@ -477,55 +477,12 @@ Then the fragrance filled the world."
 </section>
 
 
-<footer class="footer">
-
-<div class="footer-logo">
-
-The Fragrance
-
-</div>
-
-<p class="footer-tagline">
-
-Some offerings cannot be measured by money.
-
-Some worship costs everything.
-
-</p>
-
-<div class="footer-links">
-
-<a href="index.html">
-
-Home
-
-</a>
-
-<a href="chapter1.html">
-
-Begin Reading
-
-</a>
-
-</div>
-
-<div class="divider"></div>
-
-<div class="copyright">
-
-© Bradley Hobbs
-
-<br><br>
-
-The fragrance filled the room.
-
-<br><br>
-
-Then the fragrance filled the world.
-
-</div>
-
-</footer>
+<div id="site-shared-footer"></div>
+<script>
+fetch("footer.html")
+  .then(response => response.text())
+  .then(markup => { document.getElementById("site-shared-footer").innerHTML = markup; });
+</script>
 
 </body>
 </html>
